@@ -27,8 +27,8 @@ importers:
         specifier: ^0.8.1
         version: 0.8.1(@trivago/prettier-plugin-sort-imports@7.0.0(prettier@3.10.3))(prettier@3.10.3)
       syncpack:
-        specifier: 14.0.0-alpha.41
-        version: 14.0.0-alpha.41
+        specifier: 15.6.0
+        version: 15.6.0
       turbo:
         specifier: ^2.11.17
         version: 2.11.17
@@ -3066,8 +3066,8 @@ packages:
   fast-uri@3.1.9:
     resolution: {integrity: sha512-hS/0Wt3Ya043oKXs0sIxrMpKQITXhMLIrVAKKXi4gozGC9v7YRWVnXIZzjNPTO02M9BdxLCWqK1yRXgNziVyJQ==}
 
-  fastq@1.19.1:
-    resolution: {integrity: sha512-GwLTyxkCXjXbxqIhTsMI2Nui8huMPtnxg7krajPJAjnEG/iiOS7i+zCtWGZR9G0NBKbXKh6X9m9UIsYX/N6vvQ==}
+  fastq@1.20.5:
+    resolution: {integrity: sha512-+dv5giXJKX0KDuv811PTv40wzmuwvan6gane0VJdtiThfHRFUzPIKp+Q9e1kT/oanUDCgj7ppIp8X2E2JWt8KQ==}
 
   fb-watchman@2.0.4:
     resolution: {integrity: sha512-tGQtaoYisPDriJBN0mT5yZSyNETnJGA1gTYxaVRAE5KUO3LI9kPUc9WIu8JXcxaIci+faIKlzXqXyPgrmubtBQ==}
@@ -4210,10 +4210,6 @@ packages:
   picocolors@1.1.1:
     resolution: {integrity: sha512-xceH2snhtb5M9liqDsmEw56le376mTZkEX/jEb/RxNFyegNul7eNslCXP9FDj/Lcu0X8KEyMceP2ntpaHrDEVA==}
 
-  picomatch@2.3.1:
-    resolution: {integrity: sha512-JU3teHTNjmE2VCGFzuY8EXzCDVwEqB2a8fsIvwaStHhAWJEeVd1o1QD80CU6+ZdEXXSLbSsuLwJjkCBWqRQUVA==}
-    engines: {node: '>=8.6'}
-
   picomatch@2.3.2:
     resolution: {integrity: sha512-V7+vQEJ06Z+c5tSye8S+nHUfI51xoXIXjHQ99cQtKUkQqqO1kO/KCJUfZXuB47h/YBlDhah2H3hdUGXn8ie0oA==}
     engines: {node: '>=8.6'}
@@ -4774,48 +4770,48 @@ packages:
     resolution: {integrity: sha512-eNRKgb3z66Yp3D2CixVujOUvXLFUTij/zVnV8KRyvFdQwpz7I5DS8UfRkTeLzb64u+dkzDSdelE24izu+zSSUg==}
     engines: {node: ^14.18.0 || >=16.0.0}
 
-  syncpack-darwin-arm64@14.0.0-alpha.41:
-    resolution: {integrity: sha512-us5vwvzAQU9lVkoTAH9pTauaIYiebBWqazfWnqJmGqbwkZCSYPVpCyaSMRWBvrnXBe0u2slENKYbj7ihRDL+hw==}
+  syncpack-darwin-arm64@15.6.0:
+    resolution: {integrity: sha512-tcIl2Ax/RkvmTeOalMPdxbwERtow1jPYoOeZekQzifSIoUrA0E2lWxnXU+pT4Eu2a5gjGlIzu4ks0lhH5czp7Q==}
     cpu: [arm64]
     os: [darwin]
 
-  syncpack-darwin-x64@14.0.0-alpha.41:
-    resolution: {integrity: sha512-YJBDvHz/wToDHGyOHUWbk8XBE1yo+0C8xqzGdzt0C2uvvOkSsdWRSI9jRIuvg02NsG8FNhh9qSw+6dg7uHcItw==}
+  syncpack-darwin-x64@15.6.0:
+    resolution: {integrity: sha512-PRXl3zUF3+dSqonUG+fWfYwFUqu1p1LLeiv6BQw/YDjJma/6HRn/MjMSvpy9iLJFcKIW1zChsljh+R9FlNcVFw==}
     cpu: [x64]
     os: [darwin]
 
-  syncpack-linux-arm64-musl@14.0.0-alpha.41:
-    resolution: {integrity: sha512-sZHr2bjLX4QnZed6tPQZUWGAEnXVHR9MZQNJVlrXK9YEXkMFtL6lCS3PW/xoerejoPg6NqoNzqEhHxN/oM9YgQ==}
+  syncpack-linux-arm64-musl@15.6.0:
+    resolution: {integrity: sha512-blN3hUQ6pmumjLD/8cgX0qBu1+PJe+MLnikExlmQNn1iPu+C+ZlNm2qe28U+sRen5+6mrJw1dRazGRgfnpg6VA==}
     cpu: [arm64]
     os: [linux]
 
-  syncpack-linux-arm64@14.0.0-alpha.41:
-    resolution: {integrity: sha512-TANOn/WN9V/rsHDCddpXthrTT6P9Eash6RDK4IEmlNiaMLkJ9WsvNg5h0yvmpSdtt8Tnm8ZxHltyOH85mJ8vuw==}
+  syncpack-linux-arm64@15.6.0:
+    resolution: {integrity: sha512-B6Bo0EsQjYqJWYMkvteacTNHRAQ6BXOZIhXZ9AF3T3jCiXe/b52uMHMOpgJGwCRaj3+euBEvtVPAdFuHl0D2nQ==}
     cpu: [arm64]
     os: [linux]
 
-  syncpack-linux-x64-musl@14.0.0-alpha.41:
-    resolution: {integrity: sha512-XNFX+D2sJZF9xpQXqChsyMumcED6cZhZGLISseQDZIPqjDN2oBOxY8/LMdd2uGozI5GpNE+FLSXr3r/P9K+J2w==}
+  syncpack-linux-x64-musl@15.6.0:
+    resolution: {integrity: sha512-coLy2rgVU2FNLdc0vS8e8JH0NN4RII3ElT2dlFGOO9D8Ymt6YdsEGB++1BBAd8DB1sNbyCZFRF4UYST1RnZbWA==}
     cpu: [x64]
     os: [linux]
 
-  syncpack-linux-x64@14.0.0-alpha.41:
-    resolution: {integrity: sha512-5t7EJ7Y1VVAZngJgKn09pKJC3MNL7G2Sevhrm9wHFbohixUrZMMCydWdYCD27ZhziK5wHsTwoq5KLEolW+IKoA==}
+  syncpack-linux-x64@15.6.0:
+    resolution: {integrity: sha512-GYPV1ewNBYrwzHIx63WAmaWJFDW0+liuzh1owDCCqEZyRS0Xvz78FDFlHyr+CkLJSf2I/wHCw7v/u71b5VTjKQ==}
     cpu: [x64]
     os: [linux]
 
-  syncpack-windows-arm64@14.0.0-alpha.41:
-    resolution: {integrity: sha512-W2u6jwzmXx2N6Lg2qH6FrBX1RTA/BLVcS7kZtgcc009IRmrY7g+xj1zQUkJoe88Xdef6eR4lMTdEBje52091rA==}
+  syncpack-windows-arm64@15.6.0:
+    resolution: {integrity: sha512-vghR2ltUJaPB9yhssVFZUsfAeRcakZIIH/OZIKHZeqxh7ULJLRPWcsTglYFL8sYLuvZcSau9YkePgt1aU5/sgg==}
     cpu: [arm64]
     os: [win32]
 
-  syncpack-windows-x64@14.0.0-alpha.41:
-    resolution: {integrity: sha512-waW81Xl1+uRscAFFAiGBnNIBkOZL8U5ajWd9F70VGHvKwV/B/6WaD9z53oGu3qge2wIyQmVzhu6uFzXT4dUONQ==}
+  syncpack-windows-x64@15.6.0:
+    resolution: {integrity: sha512-/rBOfCzuFJXr70oTA0W4WVja35471NwZMOZQOvDo2kmacBrrW3kQBWlPrbBISBUVPlblAjII01gxmRXXTwHTMA==}
     cpu: [x64]
     os: [win32]
 
-  syncpack@14.0.0-alpha.41:
-    resolution: {integrity: sha512-f21N5TpE7tpyoobmkrWZo5+YpFmqcDXrBUZMYcJ6F0V8pciuWslPBgpcIHeVDv1qqrcyjP1i3ovauif2ya7Clw==}
+  syncpack@15.6.0:
+    resolution: {integrity: sha512-s3Pf/v4P7j34j+qkBYFQFCrrfi3W6rBAUiFgTYYytOGmgWXgUx3rBnRPz2vP6VsGiiIuHh93vuCWNSKmyHWOHg==}
     engines: {node: '>=14.17.0'}
     hasBin: true
 
@@ -6013,7 +6009,7 @@ snapshots:
     dependencies:
       '@jest/types': 30.5.1
       '@sinonjs/fake-timers': 15.5.0
-      '@types/node': 26.6.12
+      '@types/node': 25.2.3
       jest-message-util: 30.5.1
       jest-mock: 30.5.2
       jest-util: 30.5.1
@@ -6316,7 +6312,7 @@ snapshots:
   '@nodelib/fs.walk@1.2.8':
     dependencies:
       '@nodelib/fs.scandir': 2.1.5
-      fastq: 1.19.1
+      fastq: 1.20.5
 
   '@opentelemetry/api@1.9.1': {}
 
@@ -7939,7 +7935,7 @@ snapshots:
 
   execa@5.1.1:
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       get-stream: 6.0.1
       human-signals: 2.1.0
       is-stream: 2.0.1
@@ -8010,7 +8006,7 @@ snapshots:
 
   fast-uri@3.1.9: {}
 
-  fastq@1.19.1:
+  fastq@1.20.5:
     dependencies:
       reusify: 1.1.0
 
@@ -8667,7 +8663,7 @@ snapshots:
     dependencies:
       '@jest/expect-utils': 30.5.2
       '@jest/types': 30.5.1
-      '@types/node': 26.6.12
+      '@types/node': 25.2.3
       jest-util: 30.5.1
 
   jest-regex-util@30.0.1: {}
@@ -9029,7 +9025,7 @@ snapshots:
   micromatch@4.0.8:
     dependencies:
       braces: 3.0.3
-      picomatch: 2.3.1
+      picomatch: 2.3.2
 
   mimic-fn@2.1.0: {}
 
@@ -9308,8 +9304,6 @@ snapshots:
   path-to-regexp@9.0.1: {}
 
   picocolors@1.1.1: {}
-
-  picomatch@2.3.1: {}
 
   picomatch@2.3.2: {}
 
@@ -9921,40 +9915,40 @@ snapshots:
     dependencies:
       '@pkgr/core': 0.3.6
 
-  syncpack-darwin-arm64@14.0.0-alpha.41:
+  syncpack-darwin-arm64@15.6.0:
     optional: true
 
-  syncpack-darwin-x64@14.0.0-alpha.41:
+  syncpack-darwin-x64@15.6.0:
     optional: true
 
-  syncpack-linux-arm64-musl@14.0.0-alpha.41:
+  syncpack-linux-arm64-musl@15.6.0:
     optional: true
 
-  syncpack-linux-arm64@14.0.0-alpha.41:
+  syncpack-linux-arm64@15.6.0:
     optional: true
 
-  syncpack-linux-x64-musl@14.0.0-alpha.41:
+  syncpack-linux-x64-musl@15.6.0:
     optional: true
 
-  syncpack-linux-x64@14.0.0-alpha.41:
+  syncpack-linux-x64@15.6.0:
     optional: true
 
-  syncpack-windows-arm64@14.0.0-alpha.41:
+  syncpack-windows-arm64@15.6.0:
     optional: true
 
-  syncpack-windows-x64@14.0.0-alpha.41:
+  syncpack-windows-x64@15.6.0:
     optional: true
 
-  syncpack@14.0.0-alpha.41:
+  syncpack@15.6.0:
     optionalDependencies:
-      syncpack-darwin-arm64: 14.0.0-alpha.41
-      syncpack-darwin-x64: 14.0.0-alpha.41
-      syncpack-linux-arm64: 14.0.0-alpha.41
-      syncpack-linux-arm64-musl: 14.0.0-alpha.41
-      syncpack-linux-x64: 14.0.0-alpha.41
-      syncpack-linux-x64-musl: 14.0.0-alpha.41
-      syncpack-windows-arm64: 14.0.0-alpha.41
-      syncpack-windows-x64: 14.0.0-alpha.41
+      syncpack-darwin-arm64: 15.6.0
+      syncpack-darwin-x64: 15.6.0
+      syncpack-linux-arm64: 15.6.0
+      syncpack-linux-arm64-musl: 15.6.0
+      syncpack-linux-x64: 15.6.0
+      syncpack-linux-x64-musl: 15.6.0
+      syncpack-windows-arm64: 15.6.0
+      syncpack-windows-x64: 15.6.0
 
   systeminformation@5.33.38: {}
 

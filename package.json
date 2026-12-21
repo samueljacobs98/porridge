@@ -8,7 +8,7 @@
     "@trivago/prettier-plugin-sort-imports": "^7.0.0",
     "prettier": "^3.10.3",
     "prettier-plugin-tailwindcss": "^0.8.1",
-    "syncpack": "14.0.0-alpha.41",
+    "syncpack": "15.6.0",
     "turbo": "^2.11.17",
     "typescript": "^6.0.3"
   },
