@@ -9,5 +9,5 @@ module.exports = {
     "<rootDir>/node_modules",
     "<rootDir>/dist",
   ],
-  transformIgnorePatterns: ["/node_modules/(?!flat)"],
+  transformIgnorePatterns: ["/node_modules/(?!(\\.pnpm|flat|path-to-regexp)[/@])"],
 }
