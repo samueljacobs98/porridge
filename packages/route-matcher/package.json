@@ -2,7 +2,7 @@
   "name": "@repo/route-matcher",
   "version": "0.0.0",
   "dependencies": {
-    "next": "16.1.6",
+    "next": "16.5.3",
     "path-to-regexp": "^8.3.0"
   },
   "devDependencies": {

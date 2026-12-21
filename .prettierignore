@@ -33,3 +33,5 @@ Thumbs.db
 
 # Tests
 coverage/
+# Next.js generated
+next-env.d.ts
