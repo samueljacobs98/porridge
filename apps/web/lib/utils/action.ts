@@ -14,8 +14,7 @@ export function action<TSchema extends ZodType, THandlerSuccess, THandlerError>(
 
 export function action<TSchema extends ZodType, THandlerSuccess, THandlerError>(
   schemaOrHandler:
-    | TSchema
-    | (() => Promise<Result<THandlerSuccess, THandlerError>>),
+    TSchema | (() => Promise<Result<THandlerSuccess, THandlerError>>),
   maybeHandler?: (
     data: ZodOutput<TSchema>
   ) => Promise<Result<THandlerSuccess, THandlerError>>
