@@ -9,7 +9,7 @@
     "@config/jest": "workspace:*",
     "@config/typescript": "workspace:*",
     "@types/jest": "^30.0.0",
-    "@types/luxon": "^3.7.1",
+    "@types/luxon": "^3.7.6",
     "@types/node": "^25.1.0",
     "eslint": "^9.39.2",
     "jest": "^30.2.0",
